@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog | TUX Energy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Skupna glava in glavna navigacija. -->
+  <header class="site-header">
+    <span class="brand">TUX Energy</span>
+    <nav class="site-nav">
+      <a href="index.html">Katalog</a>
+      <a href="o_podjetju.html">O podjetju</a>
+      <a href="kosarica.html">Košarica</a>
+      <a href="prijava.html">Prijava / Registracija</a>
+    </nav>
+  </header>
+  <main class="page index">
+    <h1>Katalog energijskih pijač</h1>
+    <p>Vsak okus je predviden v različici s sladkorjem in brez njega, na voljo posamično ali v pakiranju po šest.</p>
+    <!-- Iskanje in razvrščanje sta v tej različici onemogočena. -->
+    <div class="catalog-toolbar">
+      <div class="catalog-search">
+        <label>Iskanje pijač
+          <input type="search" disabled>
+        </label>
+        <button disabled>Išči</button>
+      </div>
+      <div class="catalog-sort">
+        <label>Razvrsti po ceni
+          <select disabled>
+            <option>Naraščajoče</option>
+            <option>Padajoče</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <!-- Kartice izdelkov. Vsaka ima povezavo na podrobnosti, količino in gumb v ločenih vrsticah. -->
+    <div class="product-grid">
+      <article class="product-card">
+        <figure class="product-card-image">
+          <a href="podrobnosti_original.html"><img src="slike/original.jpg" alt="Pločevinka TUX Original" width="560" height="840" loading="lazy"></a>
+          <figcaption class="image-credit">Slika je ustvarjena z umetno inteligenco.</figcaption>
+        </figure>
+        <h2>TUX Original</h2>
+        <p>Klasični okus</p>
+        <p class="product-rating">Brez ocen</p>
+        <p class="product-price">1,70 €</p>
+        <div class="product-actions">
+          <div><a href="podrobnosti_original.html">Podrobnosti</a></div>
+          <div>
+            <label>Količina <input type="number" min="1" value="1" disabled></label>
+          </div>
+          <div><button disabled>Dodaj v košarico</button></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <figure class="product-card-image">
+          <a href="podrobnosti_ubuntu.html"><img src="slike/ubuntu.jpg" alt="Pločevinka TUX Ubuntu" width="560" height="840" loading="lazy"></a>
+          <figcaption class="image-credit">Slika je ustvarjena z umetno inteligenco.</figcaption>
+        </figure>
+        <h2>TUX Ubuntu</h2>
+        <p>Rdeča pomaranča in mango</p>
+        <p class="product-rating">Brez ocen</p>
+        <p class="product-price">1,70 €</p>
+        <div class="product-actions">
+          <div><a href="podrobnosti_ubuntu.html">Podrobnosti</a></div>
+          <div>
+            <label>Količina <input type="number" min="1" value="1" disabled></label>
+          </div>
+          <div><button disabled>Dodaj v košarico</button></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <figure class="product-card-image">
+          <a href="podrobnosti_arch.html"><img src="slike/arch.jpg" alt="Pločevinka TUX Arch" width="560" height="840" loading="lazy"></a>
+          <figcaption class="image-credit">Slika je ustvarjena z umetno inteligenco.</figcaption>
+        </figure>
+        <h2>TUX Arch</h2>
+        <p>Modra malina</p>
+        <p class="product-rating">Brez ocen</p>
+        <p class="product-price">1,70 €</p>
+        <div class="product-actions">
+          <div><a href="podrobnosti_arch.html">Podrobnosti</a></div>
+          <div>
+            <label>Količina <input type="number" min="1" value="1" disabled></label>
+          </div>
+          <div><button disabled>Dodaj v košarico</button></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <figure class="product-card-image">
+          <a href="podrobnosti_mint.html"><img src="slike/mint.jpg" alt="Pločevinka TUX Mint" width="560" height="840" loading="lazy"></a>
+          <figcaption class="image-credit">Slika je ustvarjena z umetno inteligenco.</figcaption>
+        </figure>
+        <h2>TUX Mint</h2>
+        <p>Limeta in sveža meta</p>
+        <p class="product-rating">Brez ocen</p>
+        <p class="product-price">1,70 €</p>
+        <div class="product-actions">
+          <div><a href="podrobnosti_mint.html">Podrobnosti</a></div>
+          <div>
+            <label>Količina <input type="number" min="1" value="1" disabled></label>
+          </div>
+          <div><button disabled>Dodaj v košarico</button></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <figure class="product-card-image">
+          <a href="podrobnosti_kali.html"><img src="slike/kali.jpg" alt="Pločevinka TUX Kali" width="560" height="840" loading="lazy"></a>
+          <figcaption class="image-credit">Slika je ustvarjena z umetno inteligenco.</figcaption>
+        </figure>
+        <h2>TUX Kali</h2>
+        <p>Robida in črni ribez</p>
+        <p class="product-rating">Brez ocen</p>
+        <p class="product-price">1,70 €</p>
+        <div class="product-actions">
+          <div><a href="podrobnosti_kali.html">Podrobnosti</a></div>
+          <div>
+            <label>Količina <input type="number" min="1" value="1" disabled></label>
+          </div>
+          <div><button disabled>Dodaj v košarico</button></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <figure class="product-card-image">
+          <a href="podrobnosti_debian.html"><img src="slike/debian.jpg" alt="Pločevinka TUX Debian" width="560" height="840" loading="lazy"></a>
+          <figcaption class="image-credit">Slika je ustvarjena z umetno inteligenco.</figcaption>
+        </figure>
+        <h2>TUX Debian</h2>
+        <p>Češnja in malina</p>
+        <p class="product-rating">Brez ocen</p>
+        <p class="product-price">1,70 €</p>
+        <div class="product-actions">
+          <div><a href="podrobnosti_debian.html">Podrobnosti</a></div>
+          <div>
+            <label>Količina <input type="number" min="1" value="1" disabled></label>
+          </div>
+          <div><button disabled>Dodaj v košarico</button></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <figure class="product-card-image">
+          <a href="podrobnosti_fedora.html"><img src="slike/fedora.jpg" alt="Pločevinka TUX Fedora" width="560" height="840" loading="lazy"></a>
+          <figcaption class="image-credit">Slika je ustvarjena z umetno inteligenco.</figcaption>
+        </figure>
+        <h2>TUX Fedora</h2>
+        <p>Borovnica in limonada</p>
+        <p class="product-rating">Brez ocen</p>
+        <p class="product-price">1,70 €</p>
+        <div class="product-actions">
+          <div><a href="podrobnosti_fedora.html">Podrobnosti</a></div>
+          <div>
+            <label>Količina <input type="number" min="1" value="1" disabled></label>
+          </div>
+          <div><button disabled>Dodaj v košarico</button></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <figure class="product-card-image">
+          <a href="podrobnosti_cachy.html"><img src="slike/cachy.jpg" alt="Pločevinka TUX Cachy" width="560" height="840" loading="lazy"></a>
+          <figcaption class="image-credit">Slika je ustvarjena z umetno inteligenco.</figcaption>
+        </figure>
+        <h2>TUX Cachy</h2>
+        <p>Zeleno jabolko in kivi</p>
+        <p class="product-rating">Brez ocen</p>
+        <p class="product-price">1,70 €</p>
+        <div class="product-actions">
+          <div><a href="podrobnosti_cachy.html">Podrobnosti</a></div>
+          <div>
+            <label>Količina <input type="number" min="1" value="1" disabled></label>
+          </div>
+          <div><button disabled>Dodaj v košarico</button></div>
+        </div>
+      </article>
+    </div>
+  </main>
+  <!-- Skupna noga s povezavo do kontaktov. -->
+  <footer class="site-footer">
+    <p>TUX Energy</p>
+    <a href="o_podjetju.html#kontakt">Kontakt</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TUX Cachy | TUX Energy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Skupna glava in glavna navigacija. -->
+  <header class="site-header">
+    <span class="brand">TUX Energy</span>
+    <nav class="site-nav">
+      <a href="index.html">Katalog</a>
+      <a href="o_podjetju.html">O podjetju</a>
+      <a href="kosarica.html">Košarica</a>
+      <a href="prijava.html">Prijava / Registracija</a>
+    </nav>
+  </header>
+  <main class="page podrobnosti">
+    <nav class="breadcrumbs" aria-label="Drobtinice">
+      <a href="index.html">Katalog</a> / <span>TUX Cachy</span>
+    </nav>
+    <!-- Slika in podatki sta ločena bloka za postavitev v dva stolpca. -->
+    <article class="product-detail">
+      <figure class="product-image">
+        <img src="slike/cachy.jpg" alt="Pločevinka TUX Cachy" width="560" height="840" loading="lazy">
+        <figcaption class="image-credit">Slika je ustvarjena z umetno inteligenco.</figcaption>
+      </figure>
+      <div class="product-info">
+        <h1>TUX Cachy</h1>
+        <p>Optimized for performance.</p>
+        <p class="product-rating">Brez ocen</p>
+        <dl class="product-specs">
+          <div><dt>Okus</dt><dd>Zeleno jabolko in kivi</dd></div>
+          <div><dt>Prostornina</dt><dd>500 ml</dd></div>
+          <div><dt>Kofein</dt><dd>160 mg</dd></div>
+          <div><dt>Distribucija</dt><dd>CachyOS</dd></div>
+        </dl>
+        <p class="product-price">1,70 €</p>
+        <div class="product-actions">
+          <label>Količina
+            <input type="number" min="1" value="1" disabled>
+          </label>
+          <button disabled>Dodaj v košarico</button>
+        </div>
+        <div class="rating">
+          <a href="prijava.html">Prijava za oddajo ocene</a>
+        </div>
+      </div>
+    </article>
+  </main>
+  <!-- Skupna noga s povezavo do kontaktov. -->
+  <footer class="site-footer">
+    <p>TUX Energy</p>
+    <a href="o_podjetju.html#kontakt">Kontakt</a>
+  </footer>
+</body>
+</html>
