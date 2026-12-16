@@ -1,0 +1,100 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[slovene]{babel}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage[margin=2.5cm]{geometry}
+
+\title{TUX Energy -- Razvoj spletne aplikacije}
+\author{Gal Jurkošek \and Nino Žohar \and Tomaž Halužan}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\newpage
+
+\section{Opis spletne strani}
+
+TUX Energy je spletna trgovina z energijskimi pijačami,
+ki jih navdihujejo različne distribucije operacijskega
+sistema Linux.
+
+Spletna stran omogoča pregled kataloga izdelkov,
+podrobnosti posameznih pijač in informacij o podjetju.
+Vključuje tudi predoglede košarice, oddaje naročila,
+prijave in registracije.
+
+Trenutna različica je statična spletna stran, zato
+dejansko naročanje in prijava uporabnikov še nista omogočena.
+
+\section{Tehnični del}
+
+\subsection{Struktura projekta}
+
+\begin{itemize}
+    \item \texttt{index.html} -- začetna stran in katalog izdelkov.
+    \item \texttt{podrobnosti\_*.html} -- podrobnosti osmih energijskih pijač.
+    \item \texttt{kosarica.html} -- nakupovalna košarica.
+    \item \texttt{narocilo.html} -- predogled oddaje naročila.
+    \item \texttt{prijava.html} -- prijava in registracija.
+    \item \texttt{o\_podjetju.html} -- informacije o podjetju.
+    \item \texttt{style.css} -- oblikovanje spletnih strani.
+    \item \texttt{slike/} -- slike izdelkov.
+    \item \texttt{dokumentacija/} -- dokumentacija projekta.
+    \item \texttt{README.md} -- osnovne informacije in povezava do strani.
+    \item \texttt{.gitignore} -- izključevanje nepotrebnih datotek.
+    \item \texttt{.github/workflows/pages.yml} -- samodejna objava strani.
+\end{itemize}
+
+\subsection{Povezave med stranmi}
+
+Spletna stran vsebuje 13 HTML strani, ki so med seboj
+povezane z navigacijskim menijem in povezavami.
+
+Z začetne strani lahko uporabnik dostopa do podrobnosti
+vseh osmih izdelkov. Navigacijski meni omogoča dostop
+do kataloga, košarice, informacij o podjetju ter prijave
+in registracije. Iz košarice je mogoče odpreti predogled
+oddaje naročila.
+
+\subsection{Uporabljene tehnologije in orodja}
+
+\begin{itemize}
+    \item HTML5 -- struktura spletne strani.
+    \item CSS3 -- oblikovanje spletne strani.
+    \item Visual Studio Code -- urejanje izvorne kode.
+    \item Git -- upravljanje različic.
+    \item GitHub -- skupinsko delo in shranjevanje projekta.
+    \item GitHub Actions -- avtomatizacija objave.
+    \item GitHub Pages -- gostovanje spletne strani.
+    \item LaTeX -- izdelava dokumentacije.
+\end{itemize}
+
+\subsection{Prenos in lokalni zagon}
+
+Za prenos projekta uporabnik v terminalu izvede:
+
+\begin{verbatim}
+git clone https://github.com/Jurky0/TUX_Energy-website.git
+cd TUX_Energy-website
+\end{verbatim}
+
+Nato v spletnem brskalniku odpre datoteko
+\texttt{index.html}.
+
+\subsection{Objava spletne strani}
+
+Spletna stran je objavljena na GitHub Pages.
+GitHub Actions omogoča samodejno objavo ob spremembah
+HTML in CSS datotek na veji \texttt{main}.
+
+Spletna stran je dostopna na naslovu:
+
+\url{https://jurky0.github.io/TUX_Energy-website/}
+
+\end{document}
