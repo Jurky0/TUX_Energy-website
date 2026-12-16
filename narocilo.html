@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oddaja naročila | TUX Energy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Skupna glava in glavna navigacija. -->
+  <header class="site-header">
+    <span class="brand">TUX Energy</span>
+    <nav class="site-nav">
+      <a href="index.html">Katalog</a>
+      <a href="o_podjetju.html">O podjetju</a>
+      <a href="kosarica.html">Košarica</a>
+      <a href="prijava.html">Prijava / Registracija</a>
+    </nav>
+  </header>
+  <main class="page narocilo">
+    <h1>Oddaja naročila</h1>
+    <p>Predogled naročila. Za oddajo je potrebna <a href="prijava.html">prijava</a>.</p>
+    <!-- Obrazec za dostavo in povzetek naročila sta ločena bloka. -->
+    <div class="checkout-layout">
+      <form class="delivery-form">
+        <fieldset disabled>
+          <legend>Podatki za dostavo</legend>
+          <div class="form-grid">
+            <div class="form-field"><label>Ime <input type="text"></label></div>
+            <div class="form-field"><label>Priimek <input type="text"></label></div>
+            <div class="form-field"><label>Naslov <input type="text"></label></div>
+            <div class="form-field"><label>Poštna številka <input type="text"></label></div>
+            <div class="form-field"><label>Kraj <input type="text"></label></div>
+            <div class="form-field"><label>Telefon <input type="tel"></label></div>
+            <div class="form-field"><label>E-pošta <input type="email"></label></div>
+          </div>
+        </fieldset>
+      </form>
+      <aside class="order-summary" aria-labelledby="povzetek">
+        <h2 id="povzetek">Pregled naročila</h2>
+        <p>Košarica je prazna.</p>
+        <button disabled>Potrdi naročilo</button>
+        <a href="kosarica.html">Nazaj v košarico</a>
+      </aside>
+    </div>
+  </main>
+  <!-- Skupna noga s povezavo do kontaktov. -->
+  <footer class="site-footer">
+    <p>TUX Energy</p>
+    <a href="o_podjetju.html#kontakt">Kontakt</a>
+  </footer>
+</body>
+</html>
