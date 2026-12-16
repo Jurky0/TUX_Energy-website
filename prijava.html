@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prijava in registracija | TUX Energy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Skupna glava in glavna navigacija. -->
+  <header class="site-header">
+    <span class="brand">TUX Energy</span>
+    <nav class="site-nav">
+      <a href="index.html">Katalog</a>
+      <a href="o_podjetju.html">O podjetju</a>
+      <a href="kosarica.html">Košarica</a>
+      <a href="prijava.html">Prijava / Registracija</a>
+    </nav>
+  </header>
+  <main class="page prijava">
+    <h1>Prijava in registracija</h1>
+    <p>Predogled obrazcev za uporabniški račun.</p>
+    <!-- Ločena obrazca za prijavo in registracijo. -->
+    <div class="account-layout">
+      <form class="login-form">
+        <fieldset disabled>
+          <legend>Prijava</legend>
+            <div class="form-field"><label>E-pošta <input type="email"></label></div>
+            <div class="form-field"><label>Geslo <input type="password"></label></div>
+          <button type="button">Prijava</button>
+        </fieldset>
+      </form>
+      <form class="register-form">
+        <fieldset disabled>
+          <legend>Registracija</legend>
+          <div class="form-grid">
+            <div class="form-field"><label>Ime <input type="text"></label></div>
+            <div class="form-field"><label>Priimek <input type="text"></label></div>
+            <div class="form-field"><label>E-pošta <input type="email"></label></div>
+            <div class="form-field"><label>Geslo <input type="password"></label></div>
+            <div class="form-field"><label>Ponovi geslo <input type="password"></label></div>
+          </div>
+          <button type="button">Registracija</button>
+        </fieldset>
+      </form>
+    </div>
+  </main>
+  <!-- Skupna noga s povezavo do kontaktov. -->
+  <footer class="site-footer">
+    <p>TUX Energy</p>
+    <a href="o_podjetju.html#kontakt">Kontakt</a>
+  </footer>
+</body>
+</html>
