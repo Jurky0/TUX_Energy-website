@@ -1,0 +1,177 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[slovene]{babel}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage[margin=2.5cm]{geometry}
+
+\title{TUX Energy -- Razvoj spletne aplikacije}
+\author{Gal Jurkošek \and Nino Žohar \and Tomaž Halužan}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\newpage
+
+\section{Opis spletne strani}
+
+TUX Energy je spletna trgovina z energijskimi pijačami,
+ki jih navdihujejo različne distribucije operacijskega
+sistema Linux.
+
+Spletna stran omogoča pregled kataloga izdelkov,
+podrobnosti posameznih pijač in informacij o podjetju.
+Vključuje tudi predoglede košarice, oddaje naročila,
+prijave in registracije.
+
+Trenutna različica je statična spletna stran, zato
+dejansko naročanje in prijava uporabnikov še nista omogočena.
+
+\section{Tehnični del}
+
+\subsection{Struktura projekta}
+
+\begin{itemize}
+    \item \texttt{index.html} -- začetna stran in katalog izdelkov.
+    \item \texttt{podrobnosti\_*.html} -- podrobnosti osmih energijskih pijač.
+    \item \texttt{kosarica.html} -- nakupovalna košarica.
+    \item \texttt{narocilo.html} -- predogled oddaje naročila.
+    \item \texttt{prijava.html} -- prijava in registracija.
+    \item \texttt{o\_podjetju.html} -- informacije o podjetju.
+    \item \texttt{style.css} -- oblikovanje spletnih strani.
+    \item \texttt{slike/} -- slike izdelkov.
+    \item \texttt{dokumentacija/} -- dokumentacija projekta.
+    \item \texttt{README.md} -- osnovne informacije in povezava do strani.
+    \item \texttt{.gitignore} -- izključevanje nepotrebnih datotek.
+    \item \texttt{.github/workflows/pages.yml} -- samodejna objava strani.
+\end{itemize}
+
+\subsection{Povezave med stranmi}
+
+Spletna stran vsebuje 13 HTML strani, ki so med seboj
+povezane z navigacijskim menijem in povezavami.
+
+Z začetne strani lahko uporabnik dostopa do podrobnosti
+vseh osmih izdelkov. Navigacijski meni omogoča dostop
+do kataloga, košarice, informacij o podjetju ter prijave
+in registracije. Iz košarice je mogoče odpreti predogled
+oddaje naročila.
+
+\subsection{Uporabljene tehnologije in orodja}
+
+\begin{itemize}
+    \item HTML5 -- struktura spletne strani.
+    \item CSS3 -- oblikovanje spletne strani.
+    \item Visual Studio Code -- urejanje izvorne kode.
+    \item Git -- upravljanje različic.
+    \item GitHub -- skupinsko delo in shranjevanje projekta.
+    \item GitHub Actions -- avtomatizacija objave.
+    \item GitHub Pages -- gostovanje spletne strani.
+    \item LaTeX -- izdelava dokumentacije.
+\end{itemize}
+
+\subsection{Prenos in lokalni zagon}
+
+Za prenos projekta uporabnik v terminalu izvede:
+
+\begin{verbatim}
+git clone https://github.com/Jurky0/TUX_Energy-website.git
+cd TUX_Energy-website
+\end{verbatim}
+
+Nato v spletnem brskalniku odpre datoteko
+\texttt{index.html}.
+
+\subsection{Objava spletne strani}
+
+Spletna stran je objavljena na GitHub Pages.
+GitHub Actions omogoča samodejno objavo ob spremembah
+HTML in CSS datotek na veji \texttt{main}.
+
+Spletna stran je dostopna na naslovu:
+
+\url{https://jurky0.github.io/TUX_Energy-website/}
+
+\newcommand{\posnetek}[3]{
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=\linewidth,
+        height=15cm,keepaspectratio]{slike/#1.png}
+        \caption{#2}
+        \label{fig:#3}
+    \end{figure}
+}
+
+\section{Navodila za uporabo}
+
+\subsection{Katalog izdelkov}
+
+Na začetni strani uporabnik vidi ponudbo energijskih
+pijač, njihove slike, okuse in cene. S klikom na
+podrobnosti odpre izbrani izdelek. Katalog je prikazan
+na sliki \ref{fig:katalog}.
+
+\posnetek{index}{Katalog izdelkov}{katalog}
+
+\subsection{Podrobnosti izdelkov}
+
+Na posamezni strani so prikazani ime izdelka, slika,
+okus, prostornina, količina kofeina in cena.
+
+Podstrani izdelkov so prikazane na slikah
+\ref{fig:original}--\ref{fig:ubuntu}.
+
+\posnetek{original}{TUX Original}{original}
+\posnetek{arch}{TUX Arch}{arch}
+\posnetek{cachy}{TUX Cachy}{cachy}
+\posnetek{debian}{TUX Debian}{debian}
+\posnetek{fedora}{TUX Fedora}{fedora}
+\posnetek{kali}{TUX Kali}{kali}
+\posnetek{mint}{TUX Mint}{mint}
+\posnetek{ubuntu}{TUX Ubuntu}{ubuntu}
+
+\subsection{Nakupovalna košarica}
+
+Košarica je dostopna prek navigacijskega menija.
+V trenutni različici prikazuje prazno košarico
+in omogoča prehod na predogled naročila
+(slika \ref{fig:kosarica}).
+
+\posnetek{kosarica}{Nakupovalna košarica}{kosarica}
+
+\subsection{Oddaja naročila}
+
+Stran vsebuje predogled obrazca za podatke o dostavi
+in povzetek naročila. Dejansko naročanje še ni omogočeno
+(slika \ref{fig:narocilo}).
+
+\posnetek{narocilo}{Oddaja naročila}{narocilo}
+
+\subsection{Prijava in registracija}
+
+Uporabniku sta predstavljena obrazca za prijavo
+in ustvarjanje uporabniškega računa
+(slika \ref{fig:prijava}).
+
+\posnetek{prijava}{Prijava in registracija}{prijava}
+
+\subsection{O podjetju}
+
+Na strani O podjetju so predstavljeni zgodovina,
+namen podjetja in kontaktne informacije
+(slika \ref{fig:podjetje}).
+
+\posnetek{o_podjetju}{Informacije o podjetju}{podjetje}
+
+\section{Zaključek}
+
+Izdelali smo statično spletno stran na podlagi žičnih
+modelov in načrtovanih funkcionalnosti. Stran je
+objavljena na GitHub Pages in predstavlja osnovo
+za nadaljnji razvoj spletne trgovine.
+\end{document}
