@@ -1,0 +1,18 @@
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# sistemske datoteke
+.DS_Store
+Thumbs.db
+
+# urejevalniki
+.vscode/
+.idea/
+*.swp
+*.kate-swp
